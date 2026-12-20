@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESP32 TFT 関数電卓 インストーラー</title>
+  <!-- ESP Web Tools 公式スクリプト（ブラウザから直接ESP32へ書き込み） -->
+  <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      background: #0f172a;
+      color: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .card {
+      width: 100%;
+      max-width: 560px;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 22px;
+      color: #38bdf8;
+    }
+    .subtitle {
+      margin: 0 0 24px;
+      font-size: 14px;
+      color: #94a3b8;
+    }
+    .install-box {
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 24px 16px;
+      margin-bottom: 24px;
+    }
+    esp-web-install-button button {
+      background: #16a34a;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 14px 28px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    esp-web-install-button button:hover {
+      background: #15803d;
+    }
+    .steps {
+      text-align: left;
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 16px 20px;
+      font-size: 13px;
+      line-height: 1.7;
+      color: #cbd5e1;
+    }
+    .steps h2 {
+      margin: 0 0 8px;
+      font-size: 14px;
+      color: #facc15;
+    }
+    .steps ol {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .note {
+      margin-top: 16px;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>ESP32 TFT 関数電卓</h1>
+    <p class="subtitle">手書き認識AI・グラフ描画・チュートリアル搭載ファームウェア</p>
+
+    <div class="install-box">
+      <esp-web-install-button manifest="./manifest.json">
+        <button slot="activate">ESP32 に書き込む</button>
+        <span slot="unsupported" style="color:#f87171;font-size:13px;">
+          ※このブラウザは非対応です。PC版の Google Chrome または Microsoft Edge で開いてください。
+        </span>
+        <span slot="not-allowed" style="color:#f87171;font-size:13px;">
+          ※HTTPS環境またはlocalhostで開く必要があります。
+        </span>
+      </esp-web-install-button>
+    </div>
+
+    <div class="steps">
+      <h2>インストール手順</h2>
+      <ol>
+        <li>対応するディスプレイ付き ESP32 を USB ケーブルで PC に接続します。</li>
+        <li>上の緑色の <strong>「ESP32 に書き込む」</strong> ボタンを押します。</li>
+        <li>表示された一覧から接続中のポート（CP210x / CH340 等）を選んで「接続」します。</li>
+        <li>書き込みが終わるまで約1分待ち、完了したらそのままお使いいただけます！</li>
+      </ol>
+    </div>
+
+    <p class="note">対応ブラウザ: Google Chrome / Microsoft Edge（PC推奨）</p>
+  </div>
+</body>
+</html>
