@@ -10,7 +10,7 @@ ESP32 TFT 関数電卓（手書きAI対応）手書き認識AI・グラフ描画
 ・データ通信対応の USB ケーブルPC（Google Chrome または Microsoft Edge）
 
 インストール手順
-・書き込みページを開く： https://sske0112.github.io/esp32-calculator/
+・書き込みページを開く： [https://sske0112.github.io/esp32-calculator/](https://sske0112.github.io/ESP32-TFT-Scientific-Calculator-with-Handwriting-AI-AI-ESP32-TFT-/)
 ・ボードを USB ケーブルで PC に接続する
 ・緑色の 「ESP32 に書き込む」 ボタンを押す
 ・表示されたポート（CH340 / CP210x など）を選んで接続する約1分待って書き込みが完了したら、そのまま使い始められます
