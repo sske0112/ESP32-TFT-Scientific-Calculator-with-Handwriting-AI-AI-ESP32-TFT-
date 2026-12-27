@@ -19,9 +19,7 @@ ESP32 TFT 関数電卓（手書きAI対応）手書き認識AI・グラフ描画
 
 インストール手順
 
-・書き込みページを開く：
-
-   [https://sske0112.github.io/esp32-calculator/](https://sske0112.github.io/ESP32-TFT-Scientific-Calculator-with-Handwriting-AI-AI-ESP32-TFT-/)
+・書き込みページを開く： [https://sske0112.github.io/esp32-calculator/](https://sske0112.github.io/ESP32-TFT-Scientific-Calculator-with-Handwriting-AI-AI-ESP32-TFT-/)
 
 ・ボードを USB ケーブルで PC に接続する
 
